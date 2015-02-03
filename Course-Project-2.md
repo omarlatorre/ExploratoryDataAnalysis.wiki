@@ -1,1 +1,1 @@
-Welcome to the ExploratoryDataAnalysis wiki!
+Welcome to the Exploratory Data Analysis wiki!
